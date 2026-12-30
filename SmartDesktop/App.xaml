@@ -1,0 +1,6 @@
+<Application x:Class="SmartDesktop.App" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" StartupUri="MainWindow.xaml">
+<Application.Resources>
+<SolidColorBrush x:Key="Text" Color="#FFF1F5FB"/><SolidColorBrush x:Key="Muted" Color="#FF9EADC0"/><SolidColorBrush x:Key="Card" Color="#FF202D40"/><SolidColorBrush x:Key="Card2" Color="#FF2A3B52"/>
+<Style TargetType="Button"><Setter Property="Foreground" Value="{StaticResource Text}"/><Setter Property="Background" Value="{StaticResource Card2}"/><Setter Property="BorderThickness" Value="0"/><Setter Property="Padding" Value="11,7"/><Setter Property="Margin" Value="3"/><Setter Property="Cursor" Value="Hand"/><Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button"><Border Background="{TemplateBinding Background}" CornerRadius="8" Padding="{TemplateBinding Padding}"><ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/></Border></ControlTemplate></Setter.Value></Setter></Style>
+<Style TargetType="TextBox"><Setter Property="Foreground" Value="{StaticResource Text}"/><Setter Property="Background" Value="#FF172233"/><Setter Property="BorderThickness" Value="0"/><Setter Property="Padding" Value="8"/><Setter Property="CaretBrush" Value="White"/></Style>
+</Application.Resources></Application>
